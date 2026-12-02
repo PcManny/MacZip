@@ -1,0 +1,16 @@
+# Gebaute Dateien
+.build/
+build/
+*.zip
+*.dmg
+
+# macOS
+.DS_Store
+
+# Persönliche Projektnotizen – nicht veröffentlichen
+CLAUDE.md
+.claude/
+
+# Zwischenschritte
+Resources/AppIcon.iconset/
+build-public.log

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>MacZip – Bitte zuerst lesen</title>
+<style>
+  :root { color-scheme: light dark; --accent: #1565e0; --muted: #6b6b6b; --box: #f2f5fa; }
+  @media (prefers-color-scheme: dark) { :root { --muted: #a0a0a0; --box: #23272e; --accent: #5aa0ff; } }
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; max-width: 680px; margin: 48px auto; padding: 0 24px; }
+  h1 { font-size: 30px; margin-bottom: 4px; }
+  .sub { color: var(--muted); margin-top: 0; }
+  h2 { font-size: 21px; margin-top: 36px; }
+  ol { padding-left: 0; list-style: none; counter-reset: step; }
+  ol li { counter-increment: step; position: relative; padding: 12px 14px 12px 56px; margin: 10px 0; background: var(--box); border-radius: 12px; }
+  ol li::before { content: counter(step); position: absolute; left: 14px; top: 11px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 600; text-align: center; line-height: 28px; }
+  ul li { margin: 6px 0; }
+  .note { border-left: 4px solid var(--accent); padding: 4px 14px; color: var(--muted); }
+  b.ui { white-space: nowrap; }
+  a.btn { display: inline-block; margin-top: 8px; padding: 7px 16px; background: var(--accent); color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; }
+  .small { font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<h1>MacZip</h1>
+<p class="sub">Archive öffnen, durchsehen, bearbeiten und erstellen – ZIP, 7z, RAR und viele mehr. Kostenlos.</p>
+
+<h2>Voraussetzungen</h2>
+<p>macOS 15 (Sequoia) oder neuer. Läuft auf Macs mit Apple-Chip und auf Intel-Macs.</p>
+
+<h2>1 · Installieren</h2>
+<ol>
+  <li>Ziehe <b>MacZip</b> in den Ordner <b class="ui">Programme</b> (im DMG-Fenster einfach auf den Ordner rechts ziehen, sonst im Finder links in der Seitenleiste).</li>
+  <li>MacZip im Ordner Programme <b>doppelklicken</b>. macOS fragt einmal, ob du ein Programm aus dem Internet öffnen möchtest – auf <b class="ui">Öffnen</b> klicken. Fertig.</li>
+</ol>
+
+<h2>2 · Falls macOS das Öffnen verweigert</h2>
+<p>Normalerweise passiert das nicht. Kommt aber die Meldung, dass MacZip <b>nicht geöffnet</b> wurde, ist das nur <b>einmal</b> nötig:</p>
+<ol>
+  <li>In der Meldung auf <b class="ui">Fertig</b> klicken – <b>nicht</b> auf „In den Papierkorb legen“.</li>
+  <li>Auf diesen Knopf klicken:<br>
+      <a class="btn" href="x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension">Datenschutz &amp; Sicherheit öffnen</a><br>
+      <span class="small">Klappt der Knopf nicht: <b class="ui">Apfel-Menü  → Systemeinstellungen</b> → <b class="ui">Datenschutz &amp; Sicherheit</b>.</span></li>
+  <li>Ganz nach unten scrollen. Bei „MacZip wurde blockiert …“ auf <b class="ui">Dennoch öffnen</b> klicken und bestätigen.</li>
+</ol>
+
+<h2>3 · So benutzt du MacZip</h2>
+<ul>
+  <li><b>Archiv öffnen:</b> Archiv auf das MacZip-Fenster ziehen oder im Finder Rechtsklick → <b class="ui">Öffnen mit → MacZip</b>.</li>
+  <li><b>Entpacken:</b> Knopf <b class="ui">Entpacken</b> (nur die ausgewählten Dateien, sonst alles). Der Pfeil daneben bietet weitere Ziele.</li>
+  <li><b>Ansehen ohne Entpacken:</b> Datei wählen und <b>Leertaste</b> drücken. Doppelklick öffnet sie.</li>
+  <li><b>Neues Archiv:</b> Dateien auf „Neues Archiv“ ziehen – ZIP oder 7z, auf Wunsch mit Passwort.</li>
+  <li><b>Im Finder:</b> Rechtsklick auf Dateien → <b class="ui">Dienste</b> → „Mit MacZip komprimieren“ oder „Mit MacZip entpacken“.</li>
+</ul>
+<p class="note">Soll MacZip ZIP-Dateien immer öffnen? In MacZip unter <b class="ui">Einstellungen → Allgemein</b> auf „MacZip als Standard für ZIP-Dateien festlegen“ klicken.</p>
+
+<h2>Fragen, Probleme oder Ideen?</h2>
+<p>Frag die Person, von der du MacZip bekommen hast – oder schreib unter
+<a href="https://github.com/PcManny/MacZip/issues">github.com/PcManny/MacZip/issues</a>.</p>
+<p class="small">MacZip sendet keine Daten ins Internet. Es enthält das offizielle 7-Zip von Igor Pavlov (www.7-zip.org, GNU LGPL).</p>
+</body>
+</html>
